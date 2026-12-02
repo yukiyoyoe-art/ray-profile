@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>โปรไฟล์เรย์ - ศุภณัฐ รักสมานฉันท์</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: #1a181d;
+      font-family: "Mali", "Itim", sans-serif;
+      color: #ffffff;
+    }
+
+    .profile-card {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      aspect-ratio: 9 / 16;
+      /* เปลี่ยนชื่อไฟล์ 'ray.jpg' ให้ตรงกับชื่อไฟล์รูปภาพที่เซฟไว้ */
+      background-image: url("teetee.jpg");
+      background-size: cover;
+      background-position: center;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+      padding: 16px 18px;
+      display: grid;
+      /* แบ่งสัดส่วนพื้นที่หลบใบหน้าคนบนและคนล่าง */
+      grid-template-rows: auto 15% auto 17% 1fr;
+    }
+
+    /* เงาตัวอักษรช่วยให้ตัวหนังสือสีขาวอ่านง่ายบนพื้นหลังสว่าง */
+    .text-shadow {
+      text-shadow:
+        0 1px 3px rgba(0, 0, 0, 0.9),
+        0 0 8px rgba(0, 0, 0, 0.75);
+    }
+
+    /* กล่องพื้นหลังโปร่งแสงบางๆ เฉพาะจุดเพื่อให้อ่านง่ายขึ้นโดยไม่บังรูป */
+    .glass-box {
+      background: rgba(20, 18, 24, 0.35);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      border-radius: 14px;
+      padding: 8px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    /* 1. โซนบนสุด: เหนือศีรษะคนบน */
+    .top-zone {
+      grid-row: 1;
+      text-align: center;
+    }
+    .header-name {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin: 0 0 2px;
+      color: #ffe4ec;
+    }
+    .bio-intro {
+      font-size: 0.74rem;
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    /* 2. โซนกลาง: ช่วงเสื้อคนบนถึงเหนือศีรษะคนล่าง */
+    .mid-zone {
+      grid-row: 3;
+      align-self: center;
+    }
+    .section-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin: 0 0 3px;
+      color: #ffd1e0;
+    }
+    .paragraph {
+      font-size: 0.73rem;
+      line-height: 1.48;
+      margin: 0;
+    }
+
+    /* 3. โซนล่าง: วางชิดซ้ายและขวาเพื่อเปิดช่องตรงกลางให้เห็นหน้าคนล่าง */
+    .bottom-zone {
+      grid-row: 5;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+    .list-block {
+      max-width: 66%;
+      font-size: 0.7rem;
+      line-height: 1.42;
+    }
+    .list-block p {
+      margin: 2px 0;
+    }
+    .bottom-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .tags-box {
+      font-family: "Itim", "Mali", sans-serif;
+      font-size: 0.68rem;
+      line-height: 1.35;
+      max-width: 58%;
+    }
+    .tags-box p {
+      margin: 1px 0;
+    }
+    .image-ref {
+      font-size: 0.66rem;
+      font-weight: 600;
+      margin: 0;
+      text-align: right;
+      color: #ffe4ec;
+    }
+  </style>
+</head>
+<body>
+  <article class="profile-card text-shadow">
+    <!-- โซนบน -->
+    <div class="top-zone glass-box">
+      <p class="header-name">มีนามว่า ศุภณัฐ รักสมานฉันท์ aka เรย์</p>
+      <p class="bio-intro">
+        อายุได้ 20ปี อยู่ชั้นปี2 สูง180เซนติเมตร หนัก67กิโลกรัม ปัจจุบันเรียนอยู่คณะเทคโนโลยีสารสนเทศ สาขาวิทยาการคอมพิวเตอร์
+      </p>
+    </div>
+
+    <!-- โซนกลาง -->
+    <div class="mid-zone glass-box">
+      <p class="section-title">หากกล่าวถึงนิสัยของเรย์....</p>
+      <p class="paragraph">
+        รักอิสระ มีนิสัยเฟรนด์ลี่เป็นกันเองกับทุกคน อาจจะติดเพี้ยนไปบ้างแต่เรื่องรักไม่เคยเก๊❣️.... เวลามีงานหรือกิจกรรมมันจะทำเต็มที่ บางทีก็กดดันตัวเองมากไป คำพูดติดปาก “ชิล” แต่จริงๆไม่เป็นเช่นนั้น คนที่สนิทจริงๆถึงจะรู้
+      </p>
+    </div>
+
+    <!-- โซนล่าง -->
+    <div class="bottom-zone">
+      <div class="list-block glass-box">
+        <p>สิ่งที่ชอบ(เธอไง ล้อเล่งง )อาวี , โรบล็อก , โกโก้ปั่นแบบเย็นๆ</p>
+        <p>สิ่งที่ไม่ชอบ ความกดดัน , แมลงสาบ , ผักแบบขม</p>
+      </div>
+
+      <div class="bottom-row">
+        <div class="tags-box glass-box">
+          <p>bl hl mostly nol top can't switch no locked lover</p>
+          <p>trigger Ray : none</p>
+          <p>trigger Owner : หนอน</p>
+        </div>
+        <p class="image-ref">Image : Teetee Wanpichit (DEXX)</p>
+      </div>
+    </div>
+  </article>
+</body>
+</html>
